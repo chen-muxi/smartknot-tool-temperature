@@ -1,0 +1,1 @@
+{"author": "SmartKnot", "category": "conversion", "description": "把摄氏度换算成华氏度和开尔文。", "description_en": "Convert degrees Celsius to Fahrenheit and kelvins.", "id": "temperature", "kind": "tools", "license": "MIT", "ref": "35d0b3579c2ea4a04930e14369f3895df056b67106d0c6f27046f1c1226ae52e", "title": "摄氏温度换算", "title_en": "Celsius converter", "version": "1.0.0"}

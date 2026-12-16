@@ -1,0 +1,1 @@
+{"fields": [{"default": 25, "key": "celsius", "label": "摄氏度", "widget": "number"}], "results": [{"key": "fahrenheit", "label": "华氏度"}, {"key": "kelvin", "label": "开尔文"}], "submit": "查看结果", "title": "摄氏温度换算"}
